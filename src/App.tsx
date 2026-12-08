@@ -180,7 +180,7 @@ export default function App() {
             aria-label="Home"
           >
             <Folder className="w-5 h-5 text-brand-blue" />
-            <span>GANI ABI SAPUTRA V.S.</span>
+            <span>jettfolio</span>
           </div>
         </Magnetic>
 
@@ -349,8 +349,8 @@ export default function App() {
         <div className="max-w-7xl mx-auto w-full flex flex-col md:flex-row justify-between items-start md:items-center gap-8 relative z-10">
           
           <div className="space-y-2 text-left">
-            <h3 className="font-display font-black text-2xl tracking-tight uppercase flex items-center gap-2">
-              <span className="text-brand-blue">●</span> GANI ABI SAPUTRA V.S.
+            <h3 className="font-display font-black text-2xl tracking-tight flex items-center gap-2">
+              <span className="text-brand-blue">●</span> jettfolio
             </h3>
             <p className="text-xs font-mono text-white/50 uppercase tracking-widest max-w-sm">
               Computer Science Student & Full Stack Web/Mobile App Developer
